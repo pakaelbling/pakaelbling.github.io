@@ -23,7 +23,7 @@ repository               : "pakaelbling/pakaelbling.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Philip Kaelbling"
   pronouns         : "he/him"  
   bio              : "MSCS Student working on mechanism design, with a focus on how information shapes multi-agent systems"
