@@ -1,0 +1,31 @@
+---
+layout: archive
+title: "Music"
+permalink: /music/
+author_profile: true
+---
+
+<p>All errors and deficiencies in music taste are my own.</p>
+
+<!-- Click-to-load: nothing from Spotify (scripts, cookies) loads until a visitor clicks the button. -->
+<div id="spotify-embed">
+  <button type="button" id="spotify-load" class="btn">Load playlist</button>
+  <p style="font-size: 0.8em;">Loading the playlist connects to Spotify, which may set cookies.
+    Or <a href="https://open.spotify.com/playlist/37i9dQZF1EpqX4OqUzpn2i">open it on Spotify</a>.</p>
+</div>
+
+<script>
+  document.getElementById('spotify-load').addEventListener('click', function () {
+    var frame = document.createElement('iframe');
+    frame.src = 'https://open.spotify.com/embed/playlist/37i9dQZF1EpqX4OqUzpn2i?utm_source=generator&theme=0';
+    frame.title = 'Spotify playlist: On Repeat';
+    frame.width = '100%';
+    frame.height = '352';
+    frame.style.border = '0';
+    frame.style.borderRadius = '12px';
+    frame.setAttribute('allow', 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture');
+    frame.setAttribute('allowfullscreen', '');
+    var box = document.getElementById('spotify-embed');
+    box.replaceChildren(frame);
+  });
+</script>
